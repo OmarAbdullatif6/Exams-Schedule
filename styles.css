@@ -312,6 +312,19 @@ body {
   border-color: var(--brand);
 }
 
+.header-map-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.header-inner {
+  flex-wrap: wrap;
+}
+
 .btn-ghost {
   background: transparent;
   color: var(--text-muted);
@@ -444,6 +457,29 @@ body {
   border-collapse: separate;
   border-spacing: 0;
   font-size: 0.95rem;
+}
+
+.table-header-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  padding: 0.9rem 1.25rem;
+}
+
+.table-heading {
+  margin: 0;
+  font-size: 1.05rem;
+  font-weight: 700;
+}
+
+.table-map-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  white-space: nowrap;
 }
 
 .table-caption {
