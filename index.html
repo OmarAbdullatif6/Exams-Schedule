@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>FCIS Fall 2026 Exam Schedule Lookup</title>
+  <meta name="description" content="Search your Fall 2026 final exam schedule, times, rooms, and seat numbers by student ID.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link visually-hidden">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">FCIS</div>
+        <div>
+          <p class="brand-org">Ain Shams University &middot; Credit Hours Programs</p>
+          <p class="brand-term">Final Exams &middot; Fall 2026</p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="container main-content">
+    <section class="hero" aria-labelledby="page-title">
+      <h1 id="page-title" tabindex="-1">Find Your Exam Schedule</h1>
+      <p class="hero-subtitle">Enter your university student ID to view your exam dates, times, rooms, and seat numbers.</p>
+
+      <search class="search-card">
+        <form id="lookup-form" action="./" method="GET" novalidate>
+          <label for="student-id" class="field-label">Student ID</label>
+          <p id="student-id-hint" class="field-hint">Enter your 10- or 11-digit university ID (e.g. 20241701801).</p>
+          <div class="search-row">
+            <input
+              id="student-id"
+              name="id"
+              type="text"
+              inputmode="numeric"
+              autocomplete="off"
+              autocorrect="off"
+              autocapitalize="none"
+              spellcheck="false"
+              enterkeyhint="search"
+              placeholder="20241701801"
+              aria-describedby="student-id-hint"
+              required
+            >
+            <button type="submit" id="search-btn" class="btn btn-primary">
+              <span class="btn-label">Search</span>
+            </button>
+          </div>
+          <div id="status-message" class="status-message" role="status" aria-live="polite" aria-atomic="true"></div>
+        </form>
+      </search>
+    </section>
+
+    <section id="results" class="results-section" hidden aria-labelledby="student-name-heading">
+      <div class="student-card">
+        <div class="student-meta">
+          <p class="eyebrow">Student Profile</p>
+          <h2 id="student-name-heading" class="student-name" lang="ar" dir="rtl"></h2>
+          <dl class="meta-grid">
+            <div class="meta-item">
+              <dt>Student ID</dt>
+              <dd id="meta-id" class="mono"></dd>
+            </div>
+            <div class="meta-item" id="meta-uel-wrap">
+              <dt>UEL ID</dt>
+              <dd id="meta-uel" class="mono"></dd>
+            </div>
+            <div class="meta-item">
+              <dt>Program</dt>
+              <dd><span id="meta-program" class="badge"></span></dd>
+            </div>
+            <div class="meta-item">
+              <dt>Level</dt>
+              <dd id="meta-level"></dd>
+            </div>
+            <div class="meta-item">
+              <dt>Total Exams</dt>
+              <dd id="meta-count"></dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="student-actions no-print">
+          <button type="button" id="copy-link-btn" class="btn btn-secondary">Copy Share Link</button>
+          <button type="button" id="print-btn" class="btn btn-secondary">Print Schedule</button>
+          <button type="button" id="clear-btn" class="btn btn-ghost">New Search</button>
+        </div>
+      </div>
+
+      <div tabindex="0" role="region" aria-labelledby="schedule-caption" class="table-wrapper">
+        <table class="schedule-table">
+          <caption id="schedule-caption" class="table-caption">Scheduled Exams</caption>
+          <thead>
+            <tr>
+              <th scope="col">Date</th>
+              <th scope="col">Time</th>
+              <th scope="col">Course</th>
+              <th scope="col">Place</th>
+              <th scope="col">Seat #</th>
+            </tr>
+          </thead>
+          <tbody id="schedule-body"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="empty-state" class="empty-state" hidden aria-labelledby="empty-heading">
+      <h2 id="empty-heading">No schedule found</h2>
+      <p id="empty-text"></p>
+      <button type="button" id="retry-btn" class="btn btn-secondary">Try another ID</button>
+    </section>
+  </main>
+
+  <footer class="site-footer no-print">
+    <div class="container footer-inner">
+      <p>Faculty of Computer &amp; Information Sciences &middot; Fall 2026 Final Exams</p>
+      <p id="dataset-info" class="footer-note"></p>
+    </div>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

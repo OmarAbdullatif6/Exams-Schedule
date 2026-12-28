@@ -1,0 +1,12 @@
+# Raw source PDFs
+Exam-Places/
+Exam-Times/
+
+# Temporary / sample extraction output
+artificial_intelligence_swe.json
+
+# OS / editor / Python noise
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db

@@ -1,0 +1,1869 @@
+[
+  {
+    "program": "AI",
+    "level": "Level 1",
+    "date": "2026-12-27",
+    "time_from": "9:00",
+    "time_to": null,
+    "exam_time": "9:00",
+    "codes": [
+      "HUM224"
+    ],
+    "text": "HUM 224 Society"
+  },
+  {
+    "program": "AI",
+    "level": "Level 1",
+    "date": "2027-01-05",
+    "time_from": "11:30",
+    "time_to": "1:30",
+    "exam_time": "11:30 - 1:30",
+    "codes": [
+      "HUM117"
+    ],
+    "text": "HUM117 Fundamentals of Economics Dr. Inji Gamal"
+  },
+  {
+    "program": "AI",
+    "level": "Level 1",
+    "date": "2027-01-17",
+    "time_from": "11:30",
+    "time_to": "1:30",
+    "exam_time": "11:30 - 1:30",
+    "codes": [
+      "BSC125"
+    ],
+    "text": "BSC125 Calculus II Dr. Soad Bakry"
+  },
+  {
+    "program": "AI",
+    "level": "Level 1",
+    "date": "2026-12-30",
+    "time_from": "2:30",
+    "time_to": "4:30",
+    "exam_time": "2:30 - 4:30",
+    "codes": [
+      "BSC121"
+    ],
+    "text": "BSC121 Physics I Dr. Salsabi l Amin - Dr. Naglaa Fathy Dr. Amr Mahmoud"
+  },
+  {
+    "program": "AI",
+    "level": "Level 1",
+    "date": "2027-01-03",
+    "time_from": "2:30",
+    "time_to": "4:30",
+    "exam_time": "2:30 - 4:30",
+    "codes": [
+      "CSC140"
+    ],
+    "text": "CSC 140 Introduction to Computers Dr. Doaa Mahmoud"
+  },
+  {
+    "program": "AI",
+    "level": "Level 1",
+    "date": "2027-01-10",
+    "time_from": "2:30",
+    "time_to": "4:30",
+    "exam_time": "2:30 - 4:30",
+    "codes": [
+      "HUM111"
+    ],
+    "text": "HUM111 Humanities Dr. Huda Nasr - Dr. Asmaa Abdeen"
+  },
+  {
+    "program": "AI",
+    "level": "Level 1",
+    "date": "2027-01-17",
+    "time_from": "2:30",
+    "time_to": "4:30",
+    "exam_time": "2:30 - 4:30",
+    "codes": [
+      "BSC122"
+    ],
+    "text": "BSC 122 Calculus I Dr. Esraa Abd El Raouf - Dr. Doaa Ezzat"
+  },
+  {
+    "program": "AI",
+    "level": "Level 1",
+    "date": "2027-01-21",
+    "time_from": "2:30",
+    "time_to": "4:30",
+    "exam_time": "2:30 - 4:30",
+    "codes": [
+      "HUM110"
+    ],
+    "text": "HUM110 English language I Dr. Ahmed Nasser - Dr. Marley Medhat"
+  },
+  {
+    "program": "AI",
+    "level": "Level 2",
+    "date": "2026-12-31",
+    "time_from": "2:30",
+    "time_to": "4:30",
+    "exam_time": "2:30 - 4:30",
+    "codes": [
+      "CSY260"
+    ],
+    "text": "CSY 260 Logic Design Dr. Donia Gamal"
+  },
+  {
+    "program": "AI",
+    "level": "Level 2",
+    "date": "2027-01-02",
+    "time_from": "2:30",
+    "time_to": "4:30",
+    "exam_time": "2:30 - 4:30",
+    "codes": [
+      "BSC221"
+    ],
+    "text": "BSC 221 Discrete Mathematics Prof. Safaa Amin"
+  },
+  {
+    "program": "AI",
+    "level": "Level 2",
+    "date": "2027-01-09",
+    "time_from": "2:30",
+    "time_to": "4:30",
+    "exam_time": "2:30 - 4:30",
+    "codes": [
+      "CSC270"
+    ],
+    "text": "CSC270 Programming II Dr. Mahmoud Zeidan"
+  },
+  {
+    "program": "AI",
+    "level": "Level 2",
+    "date": "2027-01-11",
+    "time_from": "2:30",
+    "time_to": "4:30",
+    "exam_time": "2:30 - 4:30",
+    "codes": [
+      "HUM113"
+    ],
+    "text": "HUM113 Report Writing Dr. Ghada Farouk Dr. Eman Bahgat"
+  },
+  {
+    "program": "AI",
+    "level": "Level 2",
+    "date": "2027-01-13",
+    "time_from": "2:30",
+    "time_to": "4:30",
+    "exam_time": "2:30 - 4:30",
+    "codes": [
+      "BSC223"
+    ],
+    "text": "BSC 223 Probability and Statistics - Dr. Mahmoud Mounir"
+  },
+  {
+    "program": "AI",
+    "level": "Level 2",
+    "date": "2027-01-18",
+    "time_from": "2:30",
+    "time_to": "4:30",
+    "exam_time": "2:30 - 4:30",
+    "codes": [
+      "INF270"
+    ],
+    "text": "INF 270 Database Management Systems Dr. Huda Amin - Dr. Fatma Nagu ib"
+  },
+  {
+    "program": "AI",
+    "level": "Level 2",
+    "date": "2027-01-21",
+    "time_from": "11:30",
+    "time_to": "1:30",
+    "exam_time": "11:30 - 1:30",
+    "codes": [
+      "CSC340"
+    ],
+    "text": "CSC 340 Analysis & Design of Algorithms Dr. Hanan Hindy"
+  },
+  {
+    "program": "AI",
+    "level": "Level 3",
+    "date": "2026-12-30",
+    "time_from": "11:30",
+    "time_to": "1:30",
+    "exam_time": "11:30 - 1:30",
+    "codes": [
+      "CSY477"
+    ],
+    "text": "CSY 477 Computer Security Technique s Dr. Al Shaimaa Abu Alian"
+  },
+  {
+    "program": "AI",
+    "level": "Level 3",
+    "date": "2027-01-03",
+    "time_from": "11:30",
+    "time_to": "1:30",
+    "exam_time": "11:30 - 1:30",
+    "codes": [
+      "CIS441"
+    ],
+    "text": "CIS 441 Artificial Intelligence Dr. Dina ElSayad"
+  },
+  {
+    "program": "AI",
+    "level": "Level 3",
+    "date": "2027-01-05",
+    "time_from": "2:30",
+    "time_to": "4:30",
+    "exam_time": "2:30 - 4:30",
+    "codes": [
+      "CSY465"
+    ],
+    "text": "CSY 465 Computer Networks Dr. Dina Fawzy"
+  },
+  {
+    "program": "AI",
+    "level": "Level 3",
+    "date": "2027-01-09",
+    "time_from": "11:30",
+    "time_to": "1:30",
+    "exam_time": "11:30 - 1:30",
+    "codes": [
+      "AIT326"
+    ],
+    "text": "AIT 326 Internet of Things Systems Security and the Cloud Dr. Hanan Hindy"
+  },
+  {
+    "program": "AI",
+    "level": "Level 3",
+    "date": "2027-01-14",
+    "time_from": "11:30",
+    "time_to": "1:30",
+    "exam_time": "11:30 - 1:30",
+    "codes": [
+      "AIT430"
+    ],
+    "text": "AIT 430 Special Topic in Artificial Intelligence Dr. Salma El Gayar"
+  },
+  {
+    "program": "AI",
+    "level": "Level 3",
+    "date": "2027-01-17",
+    "time_from": "11:30",
+    "time_to": "1:30",
+    "exam_time": "11:30 - 1:30",
+    "codes": [
+      "AIT415"
+    ],
+    "text": "AIT 415 Parallel Programming Languages and Systems Dr. Randa Mohamed"
+  },
+  {
+    "program": "AI",
+    "level": "Level 4",
+    "date": "2026-12-31",
+    "time_from": "11:30",
+    "time_to": "1:30",
+    "exam_time": "11:30 - 1:30",
+    "codes": [
+      "AIT429"
+    ],
+    "text": "AIT 429 Big Data Analytics Prof. Sherine Rady"
+  },
+  {
+    "program": "AI",
+    "level": "Level 4",
+    "date": "2027-01-04",
+    "time_from": "11:30",
+    "time_to": "1:30",
+    "exam_time": "11:30 - 1:30",
+    "codes": [
+      "AIT417"
+    ],
+    "text": "AIT 417 Introduction to Vision and Robotics Dr. Dina Khattab"
+  },
+  {
+    "program": "AI",
+    "level": "Level 4",
+    "date": "2027-01-10",
+    "time_from": "11:30",
+    "time_to": "1:30",
+    "exam_time": "11:30 - 1:30",
+    "codes": [
+      "SCO313"
+    ],
+    "text": "SCO 313 Numerical Computing Prof. Safaa Amin"
+  },
+  {
+    "program": "AI",
+    "level": "Level 4",
+    "date": "2027-01-13",
+    "time_from": "11:30",
+    "time_to": "1:30",
+    "exam_time": "11:30 - 1:30",
+    "codes": [
+      "AIT422",
+      "AIT322"
+    ],
+    "text": "AIT 422 Genetic Algorithms Prof. Abeer Mahmoud AIT 322 Machine Learning and Pattern Re cognition Dr. Dina Khattab"
+  },
+  {
+    "program": "AI",
+    "level": "Level 4",
+    "date": "2027-01-16",
+    "time_from": "11:30",
+    "time_to": "1:30",
+    "exam_time": "11:30 - 1:30",
+    "codes": [
+      "AIT428"
+    ],
+    "text": "AIT 428 Intelligent Autonomous Robotics and Robotics Dr. Dalia Shouman"
+  },
+  {
+    "program": "Bio",
+    "level": "Level 1",
+    "date": "2026-12-27",
+    "time_from": "9:00",
+    "time_to": null,
+    "exam_time": "9:00",
+    "codes": [
+      "HUM119"
+    ],
+    "text": "HUM 119 Human Rights"
+  },
+  {
+    "program": "Bio",
+    "level": "Level 1",
+    "date": "2027-01-17",
+    "time_from": "11:30",
+    "time_to": "1:30",
+    "exam_time": "11:30 - 1:30",
+    "codes": [
+      "BSC125"
+    ],
+    "text": "BSC125 Calculus II Dr. Soad Bakry"
+  },
+  {
+    "program": "Bio",
+    "level": "Level 1",
+    "date": "2026-12-30",
+    "time_from": "2:30",
+    "time_to": "4:30",
+    "exam_time": "2:30 - 4:30",
+    "codes": [
+      "BSC121"
+    ],
+    "text": "BSC121 Physics I Dr. Salsabil Amin - Dr. Amr Mahmoud"
+  },
+  {
+    "program": "Bio",
+    "level": "Level 1",
+    "date": "2027-01-03",
+    "time_from": "2:30",
+    "time_to": "4:30",
+    "exam_time": "2:30 - 4:30",
+    "codes": [
+      "CIS160"
+    ],
+    "text": "CIS 160 Introduction to Computer Sciences Dr. Naglaa Fathy - Dr. Doaa Mahmoud"
+  },
+  {
+    "program": "Bio",
+    "level": "Level 1",
+    "date": "2027-01-05",
+    "time_from": "2:30",
+    "time_to": "4:30",
+    "exam_time": "2:30 - 4:30",
+    "codes": [
+      "BIO111"
+    ],
+    "text": "BIO 111 Introduction to Biology Dr. Hesham Zayed"
+  },
+  {
+    "program": "Bio",
+    "level": "Level 1",
+    "date": "2027-01-10",
+    "time_from": "2:30",
+    "time_to": "4:30",
+    "exam_time": "2:30 - 4:30",
+    "codes": [
+      "HUM204"
+    ],
+    "text": "HUM 204 Psychology Dr. Huda Nasr - Dr. Asmaa Abdeen"
+  },
+  {
+    "program": "Bio",
+    "level": "Level 1",
+    "date": "2027-01-13",
+    "time_from": "2:30",
+    "time_to": "4:30",
+    "exam_time": "2:30 - 4:30",
+    "codes": [],
+    "text": "BSC2123 Probability and Statistics Dr. Mahmoud Mounir"
+  },
+  {
+    "program": "Bio",
+    "level": "Level 1",
+    "date": "2027-01-17",
+    "time_from": "2:30",
+    "time_to": "4:30",
+    "exam_time": "2:30 - 4:30",
+    "codes": [
+      "BSC122"
+    ],
+    "text": "BSC 122 Calculus I Dr. Esraa Abd El Raouf - Dr. Doaa Ezzat"
+  },
+  {
+    "program": "Bio",
+    "level": "Level 1",
+    "date": "2027-01-21",
+    "time_from": "2:30",
+    "time_to": "4:30",
+    "exam_time": "2:30 - 4:30",
+    "codes": [
+      "HUM110"
+    ],
+    "text": "HUM110 English language I Dr. Ahmed Nasser - Dr. Marley Medhat"
+  },
+  {
+    "program": "Bio",
+    "level": "Level 2",
+    "date": "2026-12-31",
+    "time_from": "2:30",
+    "time_to": "4:30",
+    "exam_time": "2:30 - 4:30",
+    "codes": [
+      "CSY260"
+    ],
+    "text": "CSY 260 Logic Design Dr. Donia Gamal"
+  },
+  {
+    "program": "Bio",
+    "level": "Level 2",
+    "date": "2027-01-02",
+    "time_from": "2:30",
+    "time_to": "4:30",
+    "exam_time": "2:30 - 4:30",
+    "codes": [
+      "BSC221"
+    ],
+    "text": "BSC 221 Discrete Mathematics Prof. Safaa Amin"
+  },
+  {
+    "program": "Bio",
+    "level": "Level 2",
+    "date": "2027-01-09",
+    "time_from": "2:30",
+    "time_to": "4:30",
+    "exam_time": "2:30 - 4:30",
+    "codes": [
+      "CIS250",
+      "CSW250"
+    ],
+    "text": "CIS 250/CSW 250 Object - Oriented Programming Dr. M ahmoud Zeidan"
+  },
+  {
+    "program": "Bio",
+    "level": "Level 2",
+    "date": "2027-01-11",
+    "time_from": "2:30",
+    "time_to": "4:30",
+    "exam_time": "2:30 - 4:30",
+    "codes": [
+      "HUM113"
+    ],
+    "text": "HUM113 Report Writing Dr. Ghada Farouk - Dr. Eman Bahgat"
+  },
+  {
+    "program": "Bio",
+    "level": "Level 2",
+    "date": "2027-01-14",
+    "time_from": "2:30",
+    "time_to": "4:30",
+    "exam_time": "2:30 - 4:30",
+    "codes": [
+      "BIO211"
+    ],
+    "text": "BIO 211 Introduction to Biophysics Dr. Ibrahim Hassan"
+  },
+  {
+    "program": "Bio",
+    "level": "Level 2",
+    "date": "2027-01-18",
+    "time_from": "2:30",
+    "time_to": "4:30",
+    "exam_time": "2:30 - 4:30",
+    "codes": [
+      "CIS280"
+    ],
+    "text": "CIS 280 Database Management Systems Dr. Huda Amin - Dr. Fatma Naguib"
+  },
+  {
+    "program": "Bio",
+    "level": "Level 3",
+    "date": "2027-01-03",
+    "time_from": "11:30",
+    "time_to": "1:30",
+    "exam_time": "11:30 - 1:30",
+    "codes": [
+      "CIS243"
+    ],
+    "text": "CIS 243 Artificial Intelligence Dr. Dina ElSayad"
+  },
+  {
+    "program": "Bio",
+    "level": "Level 3",
+    "date": "2027-01-05",
+    "time_from": "2:30",
+    "time_to": "4:30",
+    "exam_time": "2:30 - 4:30",
+    "codes": [
+      "CIS365",
+      "CHW465"
+    ],
+    "text": "CIS 365/CHW 465 Computer Networks Dr. Dina Fawzy"
+  },
+  {
+    "program": "Bio",
+    "level": "Level 3",
+    "date": "2027-01-09",
+    "time_from": "11:30",
+    "time_to": "1:30",
+    "exam_time": "11:30 - 1:30",
+    "codes": [
+      "BIO311"
+    ],
+    "text": "BIO 311 Genetic Engineering Dr. Mohamed Naguib"
+  },
+  {
+    "program": "Bio",
+    "level": "Level 3",
+    "date": "2027-01-12",
+    "time_from": "2:30",
+    "time_to": "4:30",
+    "exam_time": "2:30 - 4:30",
+    "codes": [
+      "CIS290"
+    ],
+    "text": "CIS 290 System Analysis & Design Dr. Amira Ali"
+  },
+  {
+    "program": "Bio",
+    "level": "Level 3",
+    "date": "2027-01-16",
+    "time_from": "11:30",
+    "time_to": "1:30",
+    "exam_time": "11:30 - 1:30",
+    "codes": [
+      "BIO321"
+    ],
+    "text": "BIO 321 Introduction to Bioinformatics Dr. Mahmoud Mounir"
+  },
+  {
+    "program": "Bio",
+    "level": "Level 3",
+    "date": "2027-01-21",
+    "time_from": "11:30",
+    "time_to": "1:30",
+    "exam_time": "11:30 - 1:30",
+    "codes": [
+      "CIS340"
+    ],
+    "text": "CIS 340 Analysis & Design of Algorithms Dr. Hanan Hindy"
+  },
+  {
+    "program": "Bio",
+    "level": "Level 4",
+    "date": "2027-01-03",
+    "time_from": "11:30",
+    "time_to": "1:30",
+    "exam_time": "11:30 - 1:30",
+    "codes": [
+      "BIO421"
+    ],
+    "text": "BIO 421 Genomic Bioinformatics Dr. Magda Ibrahim"
+  },
+  {
+    "program": "Bio",
+    "level": "Level 4",
+    "date": "2027-01-05",
+    "time_from": "11:30",
+    "time_to": "1:30",
+    "exam_time": "11:30 - 1:30",
+    "codes": [
+      "INF427"
+    ],
+    "text": "INF 427 Information Visualization Dr. Amira Ali"
+  },
+  {
+    "program": "Bio",
+    "level": "Level 4",
+    "date": "2027-01-13",
+    "time_from": "11:30",
+    "time_to": "1:30",
+    "exam_time": "11:30 - 1:30",
+    "codes": [
+      "BIO442",
+      "CSW352",
+      "BSC225"
+    ],
+    "text": "BIO 442 Biostatistics Dr. Mahmoud Mounir CSW352 Operating Systems Dr. Hanan Hindy BSC225 Mathematics 4 Prof. Safaa Amin"
+  },
+  {
+    "program": "Bio",
+    "level": "Level 4",
+    "date": "2027-01-14",
+    "time_from": "11:30",
+    "time_to": "1:30",
+    "exam_time": "11:30 - 1:30",
+    "codes": [
+      "CSC440"
+    ],
+    "text": "CSC440 Image Processing Dr. Salma El Gayar"
+  },
+  {
+    "program": "Bio",
+    "level": "Level 4",
+    "date": "2027-01-16",
+    "time_from": "2:30",
+    "time_to": "4:30",
+    "exam_time": "2:30 - 4:30",
+    "codes": [
+      "CIS230",
+      "INF311"
+    ],
+    "text": "CIS 230 Operations Research Prof. Safaa Amin INF 311 Data Mining Prof. Walaa Khaled"
+  },
+  {
+    "program": "CSEC",
+    "level": "Level 1",
+    "date": "2026-12-27",
+    "time_from": "9:00",
+    "time_to": null,
+    "exam_time": "9:00",
+    "codes": [],
+    "text": "Hum 224"
+  },
+  {
+    "program": "CSEC",
+    "level": "Level 1",
+    "date": "2027-01-05",
+    "time_from": "11:30",
+    "time_to": "1:30",
+    "exam_time": "11:30 - 1:30",
+    "codes": [
+      "HUM117"
+    ],
+    "text": "HUM117 Fundamentals of Economics Dr. Inji Gamal"
+  },
+  {
+    "program": "CSEC",
+    "level": "Level 1",
+    "date": "2027-01-17",
+    "time_from": "11:30",
+    "time_to": "1:30",
+    "exam_time": "11:30 - 1:30",
+    "codes": [
+      "BSC125"
+    ],
+    "text": "BSC 125 Mathematics 2 Dr. Soad Bakry"
+  },
+  {
+    "program": "CSEC",
+    "level": "Level 1",
+    "date": "2026-12-30",
+    "time_from": "2:30",
+    "time_to": "4:30",
+    "exam_time": "2:30 - 4:30",
+    "codes": [
+      "BSC121"
+    ],
+    "text": "BSC121 Physics I Dr. Salsabil Amin - Dr. Amr Mahmoud"
+  },
+  {
+    "program": "CSEC",
+    "level": "Level 1",
+    "date": "2027-01-03",
+    "time_from": "2:30",
+    "time_to": "4:30",
+    "exam_time": "2:30 - 4:30",
+    "codes": [
+      "CSC140"
+    ],
+    "text": "CSC 140 Introduction to Computers Dr. Naglaa Fathy - Dr. Doaa Mahmoud"
+  },
+  {
+    "program": "CSEC",
+    "level": "Level 1",
+    "date": "2027-01-10",
+    "time_from": "2:30",
+    "time_to": "4:30",
+    "exam_time": "2:30 - 4:30",
+    "codes": [
+      "HUM111"
+    ],
+    "text": "HUM111 Humanities Dr. Huda Nasr Dr. Asmaa Abdeen"
+  },
+  {
+    "program": "CSEC",
+    "level": "Level 1",
+    "date": "2027-01-11",
+    "time_from": "2:30",
+    "time_to": "4:30",
+    "exam_time": "2:30 - 4:30",
+    "codes": [
+      "HUM113"
+    ],
+    "text": "HUM113 Report Writing - Dr. Ghada Farouk - Dr. Eman Bahgat"
+  },
+  {
+    "program": "CSEC",
+    "level": "Level 1",
+    "date": "2027-01-17",
+    "time_from": "2:30",
+    "time_to": "4:30",
+    "exam_time": "2:30 - 4:30",
+    "codes": [
+      "BSC122"
+    ],
+    "text": "BSC 122 Mathematics 1 Dr. Esraa Abd El Raouf - Dr. Doaa Ezzat"
+  },
+  {
+    "program": "CSEC",
+    "level": "Level 1",
+    "date": "2027-01-21",
+    "time_from": "2:30",
+    "time_to": "4:30",
+    "exam_time": "2:30 - 4:30",
+    "codes": [
+      "HUM110"
+    ],
+    "text": "HUM110 English language I Dr. Ahmed Nasser - Dr. Marley Medhat"
+  },
+  {
+    "program": "CSEC",
+    "level": "Level 2",
+    "date": "2026-12-30",
+    "time_from": "2:30",
+    "time_to": "4:30",
+    "exam_time": "2:30 - 4:30",
+    "codes": [
+      "SEC203"
+    ],
+    "text": "SEC 203 Web Development Dr. Dina ElSayad"
+  },
+  {
+    "program": "CSEC",
+    "level": "Level 2",
+    "date": "2026-12-31",
+    "time_from": "2:30",
+    "time_to": "4:30",
+    "exam_time": "2:30 - 4:30",
+    "codes": [
+      "CSY260"
+    ],
+    "text": "CSY 260 Logic Design Dr. Donia Gamal"
+  },
+  {
+    "program": "CSEC",
+    "level": "Level 2",
+    "date": "2027-01-02",
+    "time_from": "2:30",
+    "time_to": "4:30",
+    "exam_time": "2:30 - 4:30",
+    "codes": [
+      "BSC221"
+    ],
+    "text": "BSC 221 Mathematics 3 Prof. Safaa Amin"
+  },
+  {
+    "program": "CSEC",
+    "level": "Level 2",
+    "date": "2027-01-05",
+    "time_from": "2:30",
+    "time_to": "4:30",
+    "exam_time": "2:30 - 4:30",
+    "codes": [
+      "SEC202"
+    ],
+    "text": "SEC 202 Introduction to Computer Networks Dr. Dina Fawz y"
+  },
+  {
+    "program": "CSEC",
+    "level": "Level 2",
+    "date": "2027-01-09",
+    "time_from": "2:30",
+    "time_to": "4:30",
+    "exam_time": "2:30 - 4:30",
+    "codes": [
+      "CSC270"
+    ],
+    "text": "CSC 270 Object - Oriented Programming Dr. Mahmoud Zeidan"
+  },
+  {
+    "program": "CSEC",
+    "level": "Level 2",
+    "date": "2027-01-13",
+    "time_from": "2:30",
+    "time_to": "4:30",
+    "exam_time": "2:30 - 4:30",
+    "codes": [
+      "BSC223"
+    ],
+    "text": "BSC 223 Probability and Statistics Dr. Mahmoud Mounir"
+  },
+  {
+    "program": "CSEC",
+    "level": "Level 2",
+    "date": "2027-01-16",
+    "time_from": "2:30",
+    "time_to": "4:30",
+    "exam_time": "2:30 - 4:30",
+    "codes": [
+      "SCC230"
+    ],
+    "text": "SCC 230 Operations Research Prof. Safaa Amin"
+  },
+  {
+    "program": "CSEC",
+    "level": "Level 3",
+    "date": "2026-12-31",
+    "time_from": "11:30",
+    "time_to": "1:30",
+    "exam_time": "11:30 - 1:30",
+    "codes": [
+      "SEC301"
+    ],
+    "text": "SEC 301 Information Security Risk Assessment Dr. Mahmoud Mounir - Eng. Abdelrahman Ali"
+  },
+  {
+    "program": "CSEC",
+    "level": "Level 3",
+    "date": "2027-01-03",
+    "time_from": "11:30",
+    "time_to": "1:30",
+    "exam_time": "11:30 - 1:30",
+    "codes": [
+      "CIS441"
+    ],
+    "text": "CIS 441 Artificial Intelligence Dr. Dina ElSayad"
+  },
+  {
+    "program": "CSEC",
+    "level": "Level 3",
+    "date": "2027-01-09",
+    "time_from": "11:30",
+    "time_to": "1:30",
+    "exam_time": "11:30 - 1:30",
+    "codes": [
+      "SEC306"
+    ],
+    "text": "SEC306 Internet of Things Dr. Hanan Hindy"
+  },
+  {
+    "program": "CSEC",
+    "level": "Level 3",
+    "date": "2027-01-12",
+    "time_from": "2:30",
+    "time_to": "4:30",
+    "exam_time": "2:30 - 4:30",
+    "codes": [
+      "INF380"
+    ],
+    "text": "INF 380 System Analysis & Design Dr. Amira Ali"
+  },
+  {
+    "program": "CSEC",
+    "level": "Level 3",
+    "date": "2027-01-18",
+    "time_from": "2:30",
+    "time_to": "4:30",
+    "exam_time": "2:30 - 4:30",
+    "codes": [
+      "INF370"
+    ],
+    "text": "INF 370 Database Management Systems Dr. Huda Amin - Dr. Fatma Mohamed"
+  },
+  {
+    "program": "CSEC",
+    "level": "Level 3",
+    "date": "2027-01-21",
+    "time_from": "11:30",
+    "time_to": "1:30",
+    "exam_time": "11:30 - 1:30",
+    "codes": [
+      "CIS340"
+    ],
+    "text": "CIS 340 Analysis & Design of Algorithms Dr. Hanan Hindy"
+  },
+  {
+    "program": "CSEC",
+    "level": "Level 4",
+    "date": "2027-01-02",
+    "time_from": "11:30",
+    "time_to": "1:30",
+    "exam_time": "11:30 - 1:30",
+    "codes": [
+      "SEC402"
+    ],
+    "text": "SEC 402 Mobile Computing Dr. Amira Ali"
+  },
+  {
+    "program": "CSEC",
+    "level": "Level 4",
+    "date": "2027-01-05",
+    "time_from": "11:30",
+    "time_to": "1:30",
+    "exam_time": "11:30 - 1:30",
+    "codes": [
+      "SEC401"
+    ],
+    "text": "SEC 401 Applied Cryptography Dr. Hanan Hindy"
+  },
+  {
+    "program": "CSEC",
+    "level": "Level 4",
+    "date": "2027-01-10",
+    "time_from": "11:30",
+    "time_to": "1:30",
+    "exam_time": "11:30 - 1:30",
+    "codes": [
+      "SEC403"
+    ],
+    "text": "SEC 403 Computer and Network Security Dr. Mahmoud Mounir - Eng. Abdelrahman Ali"
+  },
+  {
+    "program": "CSEC",
+    "level": "Level 4",
+    "date": "2027-01-13",
+    "time_from": "11:30",
+    "time_to": "1:30",
+    "exam_time": "11:30 - 1:30",
+    "codes": [
+      "SEC412"
+    ],
+    "text": "SEC 412 Gen eral Elective I Prof. Mostafa Aref"
+  },
+  {
+    "program": "CSEC",
+    "level": "Level 4",
+    "date": "2027-01-16",
+    "time_from": "11:30",
+    "time_to": "1:30",
+    "exam_time": "11:30 - 1:30",
+    "codes": [
+      "SEC406"
+    ],
+    "text": "SEC 406 Introduction to number theory Prof. Safaa Amin"
+  },
+  {
+    "program": "DMM",
+    "level": "Level 1",
+    "date": "2026-12-27",
+    "time_from": "9:00",
+    "time_to": null,
+    "exam_time": "9:00",
+    "codes": [
+      "HUM224"
+    ],
+    "text": "HUM 224 Society Cases Dr. Eman Amin"
+  },
+  {
+    "program": "DMM",
+    "level": "Level 1",
+    "date": "2026-12-30",
+    "time_from": "2:30",
+    "time_to": "4:30",
+    "exam_time": "2:30 - 4:30",
+    "codes": [
+      "BSC121"
+    ],
+    "text": "BSC121 Physics I Dr. Salsabil Amin Dr. Amr Mahmoud"
+  },
+  {
+    "program": "DMM",
+    "level": "Level 1",
+    "date": "2026-12-31",
+    "time_from": "2:30",
+    "time_to": "4:30",
+    "exam_time": "2:30 - 4:30",
+    "codes": [
+      "BSC291"
+    ],
+    "text": "BSC 291 General Physics II ) Logic Design ( - Dr. Donia Gamal"
+  },
+  {
+    "program": "DMM",
+    "level": "Level 1",
+    "date": "2027-01-03",
+    "time_from": "2:30",
+    "time_to": "4:30",
+    "exam_time": "2:30 - 4:30",
+    "codes": [
+      "CSC150"
+    ],
+    "text": "CSC150 Programming I Dr. Naglaa Fathy D r. Doaa Mahmoud"
+  },
+  {
+    "program": "DMM",
+    "level": "Level 1",
+    "date": "2027-01-10",
+    "time_from": "2:30",
+    "time_to": "4:30",
+    "exam_time": "2:30 - 4:30",
+    "codes": [
+      "HUM111"
+    ],
+    "text": "HUM111 Humanities - Dr. Huda Nasr - Dr. Asmaa Abdeen"
+  },
+  {
+    "program": "DMM",
+    "level": "Level 1",
+    "date": "2027-01-17",
+    "time_from": "2:30",
+    "time_to": "4:30",
+    "exam_time": "2:30 - 4:30",
+    "codes": [
+      "BSC122"
+    ],
+    "text": "BSC 122 Calculus I Dr. Esraa Abd El Raouf - Dr. Doaa Ezzat"
+  },
+  {
+    "program": "DMM",
+    "level": "Level 1",
+    "date": "2027-01-21",
+    "time_from": "2:30",
+    "time_to": "4:30",
+    "exam_time": "2:30 - 4:30",
+    "codes": [
+      "HUM110"
+    ],
+    "text": "HUM110 English language I Dr. Ahmed Nasser - Dr. Marley Medhat"
+  },
+  {
+    "program": "DMM",
+    "level": "Level 2",
+    "date": "2027-01-05",
+    "time_from": "11:30",
+    "time_to": "1:30",
+    "exam_time": "11:30 - 1:30",
+    "codes": [
+      "HUM117"
+    ],
+    "text": "HUM117 Fundamentals of Economics Dr. Inji Gamal"
+  },
+  {
+    "program": "DMM",
+    "level": "Level 2",
+    "date": "2027-01-13",
+    "time_from": "11:30",
+    "time_to": "1:30",
+    "exam_time": "11:30 - 1:30",
+    "codes": [
+      "CSC453"
+    ],
+    "text": "CSC 453 Software Projects Management Prof. Mostafa Aref"
+  },
+  {
+    "program": "DMM",
+    "level": "Level 2",
+    "date": "2027-01-02",
+    "time_from": "2:30",
+    "time_to": "4:30",
+    "exam_time": "2:30 - 4:30",
+    "codes": [
+      "BSC221"
+    ],
+    "text": "BSC 221 Discrete Mathematics Prof. Safaa Amin"
+  },
+  {
+    "program": "DMM",
+    "level": "Level 2",
+    "date": "2027-01-09",
+    "time_from": "2:30",
+    "time_to": "4:30",
+    "exam_time": "2:30 - 4:30",
+    "codes": [
+      "DMM474"
+    ],
+    "text": "DMM 474 Special Topic in Digital Multimedia (OOP) Dr. Mahmoud Zeidan"
+  },
+  {
+    "program": "DMM",
+    "level": "Level 2",
+    "date": "2027-01-13",
+    "time_from": "2:30",
+    "time_to": "4:30",
+    "exam_time": "2:30 - 4:30",
+    "codes": [
+      "BSC223"
+    ],
+    "text": "BSC 223 Probability and Statistics Dr. Mahmoud Mounir"
+  },
+  {
+    "program": "DMM",
+    "level": "Level 2",
+    "date": "2027-01-16",
+    "time_from": "2:30",
+    "time_to": "4:30",
+    "exam_time": "2:30 - 4:30",
+    "codes": [
+      "SCC230"
+    ],
+    "text": "SCC 230 Operations Research Prof. Safaa Amin"
+  },
+  {
+    "program": "DMM",
+    "level": "Level 2",
+    "date": "2027-01-21",
+    "time_from": "2:30",
+    "time_to": "4:30",
+    "exam_time": "2:30 - 4:30",
+    "codes": [
+      "DMM442"
+    ],
+    "text": "DMM 442 Multimedia Prof. Sheri ne Rady"
+  },
+  {
+    "program": "DMM",
+    "level": "Level 3",
+    "date": "2026-12-30",
+    "time_from": "11:30",
+    "time_to": "1:30",
+    "exam_time": "11:30 - 1:30",
+    "codes": [
+      "DMM426"
+    ],
+    "text": "DMM 426 Computer and Information Security Dr. Al Shaimaa Abu Alian"
+  },
+  {
+    "program": "DMM",
+    "level": "Level 3",
+    "date": "2027-01-03",
+    "time_from": "11:30",
+    "time_to": "1:30",
+    "exam_time": "11:30 - 1:30",
+    "codes": [
+      "IS441"
+    ],
+    "text": "C IS 441 Artificial Intelligence Dr. Dina ElSayad"
+  },
+  {
+    "program": "DMM",
+    "level": "Level 3",
+    "date": "2027-01-05",
+    "time_from": "2:30",
+    "time_to": "4:30",
+    "exam_time": "2:30 - 4:30",
+    "codes": [
+      "CSY465"
+    ],
+    "text": "CSY 465 Computer Networks Dr. Dina Fawzy"
+  },
+  {
+    "program": "DMM",
+    "level": "Level 3",
+    "date": "2027-01-10",
+    "time_from": "11:30",
+    "time_to": "1:30",
+    "exam_time": "11:30 - 1:30",
+    "codes": [
+      "SCO313"
+    ],
+    "text": "SCO 313 Numerical Computing Prof. Safaa Amin"
+  },
+  {
+    "program": "DMM",
+    "level": "Level 3",
+    "date": "2027-01-18",
+    "time_from": "2:30",
+    "time_to": "4:30",
+    "exam_time": "2:30 - 4:30",
+    "codes": [
+      "INF211"
+    ],
+    "text": "INF 211 Database Management Dr. Huda Amin - Dr. Fatma Naguib"
+  },
+  {
+    "program": "DMM",
+    "level": "Level 3",
+    "date": "2027-01-21",
+    "time_from": "11:30",
+    "time_to": "1:30",
+    "exam_time": "11:30 - 1:30",
+    "codes": [
+      "CSC340"
+    ],
+    "text": "CSC 340 Analysis & Design of Algorithms Dr. Hanan Hindy"
+  },
+  {
+    "program": "DMM",
+    "level": "Level 4",
+    "date": "2027-01-02",
+    "time_from": "11:30",
+    "time_to": "1:30",
+    "exam_time": "11:30 - 1:30",
+    "codes": [
+      "DMM461"
+    ],
+    "text": "DMM 461 Mobile Applications Dr. Amira Ali"
+  },
+  {
+    "program": "DMM",
+    "level": "Level 4",
+    "date": "2027-01-05",
+    "time_from": "11:30",
+    "time_to": "1:30",
+    "exam_time": "11:30 - 1:30",
+    "codes": [
+      "CSC420"
+    ],
+    "text": "CSC 420 Embedded Systems Dr. Randa Mohamed"
+  },
+  {
+    "program": "DMM",
+    "level": "Level 4",
+    "date": "2027-01-09",
+    "time_from": "11:30",
+    "time_to": "1:30",
+    "exam_time": "11:30 - 1:30",
+    "codes": [
+      "DMM470",
+      "CSC342"
+    ],
+    "text": "DMM 470 Internet of Things Dr. Hanan Hindy CSC342 Computer Graphics Dr. Salsabil Amin"
+  },
+  {
+    "program": "DMM",
+    "level": "Level 4",
+    "date": "2027-01-14",
+    "time_from": "11:30",
+    "time_to": "1:30",
+    "exam_time": "11:30 - 1:30",
+    "codes": [
+      "DMM432"
+    ],
+    "text": "DMM 432 Image Processing Dr. Salma El Gayar"
+  },
+  {
+    "program": "DMM",
+    "level": "Level 4",
+    "date": "2027-01-16",
+    "time_from": "2:30",
+    "time_to": "4:30",
+    "exam_time": "2:30 - 4:30",
+    "codes": [
+      "DMM331"
+    ],
+    "text": "DMM 331 Digital Signal Processing Dr. Manal Tantawi"
+  },
+  {
+    "program": "Rob",
+    "level": "Level 1",
+    "date": "2026-12-27",
+    "time_from": "9:00",
+    "time_to": null,
+    "exam_time": "9:00",
+    "codes": [
+      "HUM119"
+    ],
+    "text": "HUM 119 Human Rights and Combating Corruption Hum 224 Society Cases"
+  },
+  {
+    "program": "Rob",
+    "level": "Level 1",
+    "date": "2026-12-31",
+    "time_from": "2:30",
+    "time_to": "4:30",
+    "exam_time": "2:30 - 4:30",
+    "codes": [
+      "BSC221"
+    ],
+    "text": "BSC 221 Discrete Mathematics Dr. Salsabil Mohamed - Dr. Mohamed Ibrahim"
+  },
+  {
+    "program": "Rob",
+    "level": "Level 1",
+    "date": "2027-01-03",
+    "time_from": "2:30",
+    "time_to": "4:30",
+    "exam_time": "2:30 - 4:30",
+    "codes": [
+      "CIS160"
+    ],
+    "text": "CIS 160 Introduction to Computer Sciences Dr. Naglaa Fat hy - Dr. Doaa Mahmoud"
+  },
+  {
+    "program": "Rob",
+    "level": "Level 1",
+    "date": "2027-01-05",
+    "time_from": "11:30",
+    "time_to": "1:30",
+    "exam_time": "11:30 - 1:30",
+    "codes": [
+      "HUM222"
+    ],
+    "text": "HUM 222 Business Administration Dr. Inji Gamal"
+  },
+  {
+    "program": "Rob",
+    "level": "Level 1",
+    "date": "2027-01-13",
+    "time_from": "2:30",
+    "time_to": "4:30",
+    "exam_time": "2:30 - 4:30",
+    "codes": [
+      "BSC221"
+    ],
+    "text": "BSC 221 Probability and Statistics Dr. Mahmoud Mounir"
+  },
+  {
+    "program": "Rob",
+    "level": "Level 1",
+    "date": "2027-01-17",
+    "time_from": "2:30",
+    "time_to": "4:30",
+    "exam_time": "2:30 - 4:30",
+    "codes": [
+      "BSC122"
+    ],
+    "text": "BSC 122 Calculus I Dr. Esraa Abd El Raouf - Dr. Doaa Ezzat"
+  },
+  {
+    "program": "Rob",
+    "level": "Level 1",
+    "date": "2027-01-21",
+    "time_from": "2:30",
+    "time_to": "4:30",
+    "exam_time": "2:30 - 4:30",
+    "codes": [
+      "HUM110"
+    ],
+    "text": "HUM110 English language I Dr. Ahmed Nasser - Dr. Marley Medhat"
+  },
+  {
+    "program": "Rob",
+    "level": "Level 2",
+    "date": "2026-12-31",
+    "time_from": "2:30",
+    "time_to": "4:30",
+    "exam_time": "2:30 - 4:30",
+    "codes": [
+      "CIS260"
+    ],
+    "text": "CIS 260 Logic Design Dr. Donia Gamal"
+  },
+  {
+    "program": "Rob",
+    "level": "Level 2",
+    "date": "2027-01-03",
+    "time_from": "11:30",
+    "time_to": "1:30",
+    "exam_time": "11:30 - 1:30",
+    "codes": [
+      "CIS243"
+    ],
+    "text": "CIS 243 Artificial Intelligence Dr. Dina ElSayad"
+  },
+  {
+    "program": "Rob",
+    "level": "Level 2",
+    "date": "2027-01-09",
+    "time_from": "2:30",
+    "time_to": "4:30",
+    "exam_time": "2:30 - 4:30",
+    "codes": [
+      "CIS250"
+    ],
+    "text": "CIS 250 Object - Oriented Programming Dr. Mahmoud Zeidan"
+  },
+  {
+    "program": "Rob",
+    "level": "Level 2",
+    "date": "2027-01-11",
+    "time_from": "2:30",
+    "time_to": "4:30",
+    "exam_time": "2:30 - 4:30",
+    "codes": [
+      "HUM113"
+    ],
+    "text": "HUM113 Report Writing Dr. Ghada Farouk Dr. Eman Baghat"
+  },
+  {
+    "program": "Rob",
+    "level": "Level 2",
+    "date": "2027-01-14",
+    "time_from": "2:30",
+    "time_to": "4:30",
+    "exam_time": "2:30 - 4:30",
+    "codes": [
+      "CIS240"
+    ],
+    "text": "CIS 240 Statistical Analysis - Dr. Ghada Hamed"
+  },
+  {
+    "program": "Rob",
+    "level": "Level 2",
+    "date": "2027-01-16",
+    "time_from": "2:30",
+    "time_to": "4:30",
+    "exam_time": "2:30 - 4:30",
+    "codes": [
+      "SCO321",
+      "CIS230"
+    ],
+    "text": "SCO 321 Digital Signal Processing Dr. Manal Tantawi CIS 230 Operations Research Prof. Safaa Amin"
+  },
+  {
+    "program": "Rob",
+    "level": "Level 2",
+    "date": "2027-01-17",
+    "time_from": "11:30",
+    "time_to": "1:30",
+    "exam_time": "11:30 - 1:30",
+    "codes": [
+      "BSC125"
+    ],
+    "text": "BSC125 Calculus II Dr. Soad Bakry"
+  },
+  {
+    "program": "Rob",
+    "level": "Level 3",
+    "date": "2027-01-02",
+    "time_from": "11:30",
+    "time_to": "1:30",
+    "exam_time": "11:30 - 1:30",
+    "codes": [
+      "SCO312"
+    ],
+    "text": "SCO 312 Modeling & Simulation Prof Howida Shedeed - Dr. Soad Bakry"
+  },
+  {
+    "program": "Rob",
+    "level": "Level 3",
+    "date": "2027-01-05",
+    "time_from": "2:30",
+    "time_to": "4:30",
+    "exam_time": "2:30 - 4:30",
+    "codes": [
+      "CIS365"
+    ],
+    "text": "CIS 365 Computer Networks Dr. Dina Fawzy"
+  },
+  {
+    "program": "Rob",
+    "level": "Level 3",
+    "date": "2027-01-10",
+    "time_from": "11:30",
+    "time_to": "1:30",
+    "exam_time": "11:30 - 1:30",
+    "codes": [
+      "SCO313"
+    ],
+    "text": "SCO 313 Numerical Comp uting Prof. Safaa Amin"
+  },
+  {
+    "program": "Rob",
+    "level": "Level 3",
+    "date": "2027-01-14",
+    "time_from": "11:30",
+    "time_to": "1:30",
+    "exam_time": "11:30 - 1:30",
+    "codes": [
+      "CSC440"
+    ],
+    "text": "CSC440 Image Processing Dr . Salma El Gayar"
+  },
+  {
+    "program": "Rob",
+    "level": "Level 3",
+    "date": "2027-01-17",
+    "time_from": "11:30",
+    "time_to": "1:30",
+    "exam_time": "11:30 - 1:30",
+    "codes": [
+      "CSY340"
+    ],
+    "text": "CSY 340 Microprocessors & Interfacing Dr. Randa Mohamed"
+  },
+  {
+    "program": "Rob",
+    "level": "Level 3",
+    "date": "2027-01-21",
+    "time_from": "11:30",
+    "time_to": "1:30",
+    "exam_time": "11:30 - 1:30",
+    "codes": [
+      "CIS340"
+    ],
+    "text": "CIS 340 Analysis & Design of Algorithms Dr. Hanan Hindy"
+  },
+  {
+    "program": "Rob",
+    "level": "Level 4",
+    "date": "2026-12-30",
+    "time_from": "11:30",
+    "time_to": "1:30",
+    "exam_time": "11:30 - 1:30",
+    "codes": [
+      "CSY410"
+    ],
+    "text": "CSY 410 Computer and Network Security Dr. Al Shaimaa Abu Alian"
+  },
+  {
+    "program": "Rob",
+    "level": "Level 4",
+    "date": "2027-01-09",
+    "time_from": "11:30",
+    "time_to": "1:30",
+    "exam_time": "11:30 - 1:30",
+    "codes": [
+      "ROC401"
+    ],
+    "text": "ROC401 Robotics: Computational Motion and Mapping Dr. Dina Khattab - Eng Mohamed Mahran"
+  },
+  {
+    "program": "Rob",
+    "level": "Level 4",
+    "date": "2027-01-12",
+    "time_from": "11:30",
+    "time_to": "1:30",
+    "exam_time": "11:30 - 1:30",
+    "codes": [
+      "ROC430"
+    ],
+    "text": "ROC430 Embedded Software and Software Testing Dr. Yasmine Afify - Eng. Eslam Gad"
+  },
+  {
+    "program": "Rob",
+    "level": "Level 4",
+    "date": "2027-01-16",
+    "time_from": "11:30",
+    "time_to": "1:30",
+    "exam_time": "11:30 - 1:30",
+    "codes": [
+      "ROC460"
+    ],
+    "text": "ROC460 Robotics: Dynamics and Control . Dina Khattab - Eng Mohame d Mahran"
+  },
+  {
+    "program": "SWE",
+    "level": "Level 1",
+    "date": "2026-12-27",
+    "time_from": "9:00",
+    "time_to": null,
+    "exam_time": "9:00",
+    "codes": [
+      "HUM119"
+    ],
+    "text": "HUM 119 Human Rights and Combating Corruption Dr. Eman Amin"
+  },
+  {
+    "program": "SWE",
+    "level": "Level 1",
+    "date": "2026-12-30",
+    "time_from": "2:30",
+    "time_to": "4:30",
+    "exam_time": "2:30 - 4:30",
+    "codes": [
+      "BSC121"
+    ],
+    "text": "BSC121 Physics I Dr. Salsabil Amin - Dr. Amr Mahmoud"
+  },
+  {
+    "program": "SWE",
+    "level": "Level 1",
+    "date": "2027-01-03",
+    "time_from": "2:30",
+    "time_to": "4:30",
+    "exam_time": "2:30 - 4:30",
+    "codes": [
+      "CIS160"
+    ],
+    "text": "CIS 160 Introduction to Computer Sciences Dr. Naglaa Fathy Dr. Doaa Mahmoud"
+  },
+  {
+    "program": "SWE",
+    "level": "Level 1",
+    "date": "2027-01-10",
+    "time_from": "2:30",
+    "time_to": "4:30",
+    "exam_time": "2:30 - 4:30",
+    "codes": [],
+    "text": "HUM 2 04 Psychology Dr. Huda Nasr - - Dr. Asmaa Abdeen"
+  },
+  {
+    "program": "SWE",
+    "level": "Level 1",
+    "date": "2027-01-13",
+    "time_from": "2:30",
+    "time_to": "4:30",
+    "exam_time": "2:30 - 4:30",
+    "codes": [
+      "BSC123"
+    ],
+    "text": "BSC123 Probability and Statistics Dr. Mahmoud Mounir"
+  },
+  {
+    "program": "SWE",
+    "level": "Level 1",
+    "date": "2027-01-17",
+    "time_from": "2:30",
+    "time_to": "4:30",
+    "exam_time": "2:30 - 4:30",
+    "codes": [
+      "BSC122"
+    ],
+    "text": "BSC 122 Calculus I Dr. Esraa Abd El Raouf - Dr. Doaa Ezzat"
+  },
+  {
+    "program": "SWE",
+    "level": "Level 1",
+    "date": "2027-01-21",
+    "time_from": "2:30",
+    "time_to": "4:30",
+    "exam_time": "2:30 - 4:30",
+    "codes": [
+      "HUM110"
+    ],
+    "text": "HUM110 English language I Dr. Ahmed Nasser - Dr. Marley Medhat"
+  },
+  {
+    "program": "SWE",
+    "level": "Level 2",
+    "date": "2026-12-31",
+    "time_from": "2:30",
+    "time_to": "4:30",
+    "exam_time": "2:30 - 4:30",
+    "codes": [
+      "CIS260",
+      "CHW260"
+    ],
+    "text": "CIS 260 / CHW 260 Logic Design Dr. Donia Gamal"
+  },
+  {
+    "program": "SWE",
+    "level": "Level 2",
+    "date": "2027-01-02",
+    "time_from": "2:30",
+    "time_to": "4:30",
+    "exam_time": "2:30 - 4:30",
+    "codes": [
+      "BSC221"
+    ],
+    "text": "BSC 221 Discrete Mathematics Prof. Safaa Amin"
+  },
+  {
+    "program": "SWE",
+    "level": "Level 2",
+    "date": "2027-01-09",
+    "time_from": "2:30",
+    "time_to": "4:30",
+    "exam_time": "2:30 - 4:30",
+    "codes": [
+      "CIS250"
+    ],
+    "text": "CIS 250 Object - Oriented Programming Dr. Mahmoud Zeidan"
+  },
+  {
+    "program": "SWE",
+    "level": "Level 2",
+    "date": "2027-01-11",
+    "time_from": "2:30",
+    "time_to": "4:30",
+    "exam_time": "2:30 - 4:30",
+    "codes": [
+      "HUM113"
+    ],
+    "text": "HUM113 Report Writing Dr . Ghada Farouk - Dr. Eman Bahgat"
+  },
+  {
+    "program": "SWE",
+    "level": "Level 2",
+    "date": "2027-01-14",
+    "time_from": "2:30",
+    "time_to": "4:30",
+    "exam_time": "2:30 - 4:30",
+    "codes": [
+      "CIS240"
+    ],
+    "text": "CIS 240 Statistical Analysis Dr. Ghada Hamed"
+  },
+  {
+    "program": "SWE",
+    "level": "Level 2",
+    "date": "2027-01-18",
+    "time_from": "2:30",
+    "time_to": "4:30",
+    "exam_time": "2:30 - 4:30",
+    "codes": [
+      "CIS280"
+    ],
+    "text": "CIS 280 Database Management Systems Dr. Huda Amin - Dr. Fatma Mohamed"
+  },
+  {
+    "program": "SWE",
+    "level": "Level 3",
+    "date": "2027-01-03",
+    "time_from": "11:30",
+    "time_to": "1:30",
+    "exam_time": "11:30 - 1:30",
+    "codes": [
+      "CIS243"
+    ],
+    "text": "CIS 243 Artificial Intelligence Computer Networks Dr. Dina ElSayad"
+  },
+  {
+    "program": "SWE",
+    "level": "Level 3",
+    "date": "2027-01-05",
+    "time_from": "2:30",
+    "time_to": "4:30",
+    "exam_time": "2:30 - 4:30",
+    "codes": [
+      "CIS365",
+      "CSY465"
+    ],
+    "text": "CIS 365/CSY 465 Dr. Dina Fawzy"
+  },
+  {
+    "program": "SWE",
+    "level": "Level 3",
+    "date": "2027-01-10",
+    "time_from": "11:30",
+    "time_to": "1:30",
+    "exam_time": "11:30 - 1:30",
+    "codes": [
+      "SWE332"
+    ],
+    "text": "SWE 332 Web Engineering & Development Dr. Naglaa Fathy"
+  },
+  {
+    "program": "SWE",
+    "level": "Level 3",
+    "date": "2027-01-12",
+    "time_from": "2:30",
+    "time_to": "4:30",
+    "exam_time": "2:30 - 4:30",
+    "codes": [
+      "INF380",
+      "CIS290"
+    ],
+    "text": "INF 380/CIS 290 System Analysis & Design Dr. Amira Ali"
+  },
+  {
+    "program": "SWE",
+    "level": "Level 3",
+    "date": "2027-01-18",
+    "time_from": "11:30",
+    "time_to": "1:30",
+    "exam_time": "11:30 - 1:30",
+    "codes": [
+      "SWE322"
+    ],
+    "text": "SWE 322 Software Design Patterns Dr. Shimaa Haridy"
+  },
+  {
+    "program": "SWE",
+    "level": "Level 3",
+    "date": "2027-01-21",
+    "time_from": "11:30",
+    "time_to": "1:30",
+    "exam_time": "11:30 - 1:30",
+    "codes": [
+      "CIS340"
+    ],
+    "text": "CIS 340 Analysis & Design of Algorithms Dr. Hanan Hindy"
+  },
+  {
+    "program": "SWE",
+    "level": "Level 4",
+    "date": "2026-12-30",
+    "time_from": "11:30",
+    "time_to": "1:30",
+    "exam_time": "11:30 - 1:30",
+    "codes": [
+      "INF412"
+    ],
+    "text": "INF 412 Cloud Computing Dr. Dina Fawzy"
+  },
+  {
+    "program": "SWE",
+    "level": "Level 4",
+    "date": "2027-01-02",
+    "time_from": "11:30",
+    "time_to": "1:30",
+    "exam_time": "11:30 - 1:30",
+    "codes": [
+      "SWE404"
+    ],
+    "text": "SWE 404 Agile Software Development Dr. Eman Amin"
+  },
+  {
+    "program": "SWE",
+    "level": "Level 4",
+    "date": "2027-01-05",
+    "time_from": "11:30",
+    "time_to": "1:30",
+    "exam_time": "11:30 - 1:30",
+    "codes": [
+      "SWE422",
+      "CSY350"
+    ],
+    "text": "SWE 422 Reusable Software Architecture Dr. Mawra Elsayed CSY350 Assembly Language Dr. Randa Mohamed"
+  },
+  {
+    "program": "SWE",
+    "level": "Level 4",
+    "date": "2027-01-09",
+    "time_from": "11:30",
+    "time_to": "1:30",
+    "exam_time": "11:30 - 1:30",
+    "codes": [
+      "CSC470"
+    ],
+    "text": "CSC 470 Internet of Things(IoT) Dr. Hanan Hindy"
+  },
+  {
+    "program": "SWE",
+    "level": "Level 4",
+    "date": "2027-01-10",
+    "time_from": "11:30",
+    "time_to": "1:30",
+    "exam_time": "11:30 - 1:30",
+    "codes": [
+      "SWE402"
+    ],
+    "text": "SWE 402 Component - Based Software Developments Prof. Mostafa Aref"
+  },
+  {
+    "program": "SWE",
+    "level": "Level 4",
+    "date": "2027-01-13",
+    "time_from": "11:30",
+    "time_to": "1:30",
+    "exam_time": "11:30 - 1:30",
+    "codes": [
+      "WE421",
+      "CIS353"
+    ],
+    "text": "S WE 421 Software Project Management Prof. Mostafa Aref CIS 353 Operating Systems Dr. Hanan Hindy"
+  },
+  {
+    "program": "SWE",
+    "level": "Level 4",
+    "date": "2027-01-16",
+    "time_from": "11:30",
+    "time_to": "1:30",
+    "exam_time": "11:30 - 1:30",
+    "codes": [
+      "SWE423"
+    ],
+    "text": "SWE 423 Software Maintenance Dr. Naglaa Fathy"
+  },
+  {
+    "program": "SWE",
+    "level": "Level 4",
+    "date": "2027-01-16",
+    "time_from": "2:30",
+    "time_to": "4:30",
+    "exam_time": "2:30 - 4:30",
+    "codes": [
+      "CIS230"
+    ],
+    "text": "CIS 230 Operations Research Prof. Safaa Amin"
+  }
+]
