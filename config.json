@@ -1,0 +1,11 @@
+{
+  "university": "Ain Shams University · Credit Hours Programs",
+  "faculty": "Faculty of Computer & Information Sciences",
+  "short_name": "FCIS",
+  "term": "Fall 2026",
+  "exam_title": "Final Exams",
+  "author": "Omar Ahmed",
+  "data_file": "./students_schedule.json",
+  "exam_places_dir": "Exam-Places",
+  "exam_times_dir": "Exam-Times"
+}

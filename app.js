@@ -1,5 +1,12 @@
 (() => {
-  const BASE_TITLE = "FCIS Fall 2026 Exam Schedule Lookup";
+  let baseTitle = "FCIS Fall 2026 Exam Schedule Lookup";
+  let dataFile = "./students_schedule.json";
+
+  const brandMark = document.getElementById("brand-mark");
+  const brandOrg = document.getElementById("brand-org");
+  const brandTerm = document.getElementById("brand-term");
+  const footerCopy = document.getElementById("footer-copy");
+
   const form = document.getElementById("lookup-form");
   const input = document.getElementById("student-id");
   const searchBtn = document.getElementById("search-btn");
@@ -72,10 +79,51 @@
     };
   }
 
+  function applyConfig(cfg) {
+    if (!cfg || typeof cfg !== "object") return;
+    const shortName = cfg.short_name || "FCIS";
+    const term = cfg.term || "Fall 2026";
+    const examTitle = cfg.exam_title || "Final Exams";
+    const faculty = cfg.faculty || "Faculty of Computer & Information Sciences";
+    const university = cfg.university || "Ain Shams University · Credit Hours Programs";
+    const author = cfg.author || "";
+
+    baseTitle = `${shortName} ${term} Exam Schedule Lookup`;
+    if (cfg.data_file) dataFile = cfg.data_file;
+
+    if (brandMark) brandMark.textContent = shortName;
+    if (brandOrg) brandOrg.textContent = university;
+    if (brandTerm) brandTerm.textContent = `${examTitle} · ${term}`;
+    if (footerCopy) {
+      footerCopy.textContent = "";
+      footerCopy.append(`${faculty} · ${term} ${examTitle}`);
+      if (author) {
+        footerCopy.append(" · Made by ");
+        const strong = document.createElement("strong");
+        strong.textContent = author;
+        footerCopy.appendChild(strong);
+      }
+    }
+    if (resultsEl.hidden && emptyEl.hidden) {
+      document.title = baseTitle;
+    }
+  }
+
+  async function loadConfig() {
+    try {
+      const res = await fetch("./config.json", { cache: "no-store" });
+      if (res.ok) {
+        applyConfig(await res.json());
+      }
+    } catch {
+      // Keep built-in defaults if config.json cannot be loaded.
+    }
+  }
+
   async function loadData() {
     if (studentsData) return studentsData;
     if (!schedulePromise) {
-      schedulePromise = fetch("./students_schedule.json", { cache: "no-store" })
+      schedulePromise = fetch(dataFile, { cache: "no-store" })
         .then((res) => {
           if (!res.ok) throw new Error(`HTTP ${res.status}`);
           return res.json();
@@ -188,7 +236,7 @@
     }
 
     scheduleBody.replaceChildren(frag);
-    document.title = `${student.id} Schedule | ${BASE_TITLE}`;
+    document.title = `${student.id} Schedule | ${baseTitle}`;
     setStatus(`Showing ${student.exams.length} exam${student.exams.length === 1 ? "" : "s"} for ID ${student.id}.`, "success");
     metaName.setAttribute("tabindex", "-1");
     metaName.focus({ preventScroll: false });
@@ -198,7 +246,7 @@
     resultsEl.hidden = true;
     emptyEl.hidden = false;
     emptyText.textContent = `We couldn't find any exams for student ID "${id}". Double-check the digits and try again.`;
-    document.title = `Not found | ${BASE_TITLE}`;
+    document.title = `Not found | ${baseTitle}`;
     setStatus(`No exams found for ID ${id}.`, "error");
     input.setAttribute("aria-invalid", "true");
     input.focus();
@@ -282,7 +330,7 @@
     input.value = "";
     input.removeAttribute("aria-invalid");
     updateUrl("");
-    document.title = BASE_TITLE;
+    document.title = baseTitle;
     setStatus("");
     input.focus();
   }
@@ -290,10 +338,11 @@
   clearBtn.addEventListener("click", resetSearch);
   retryBtn.addEventListener("click", resetSearch);
 
-  // Preload dataset silently and support direct ?id= links
+  // Load config first, then preload dataset and support direct ?id= links
   const params = new URLSearchParams(window.location.search);
   const initialId = params.get("id");
-  loadData()
+  loadConfig()
+    .then(() => loadData())
     .then(() => {
       if (initialId) {
         runLookup(initialId);
