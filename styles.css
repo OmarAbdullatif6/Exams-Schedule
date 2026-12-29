@@ -428,13 +428,261 @@ body {
 }
 
 .place-badge {
-  display: inline-block;
-  padding: 0.22rem 0.65rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.28rem 0.7rem;
   border-radius: var(--radius-sm);
   background: var(--place-bg);
   color: var(--place-text);
+  font: inherit;
   font-weight: 700;
   font-size: 0.9rem;
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: border-color 150ms ease, transform 120ms ease;
+}
+
+.place-badge:hover {
+  border-color: var(--place-text);
+}
+
+.place-badge::after {
+  content: "›";
+  font-size: 1.05rem;
+  line-height: 1;
+  opacity: 0.75;
+}
+
+/* Room Roster Modal */
+dialog.room-dialog:modal {
+  overscroll-behavior: contain;
+}
+
+dialog.room-dialog::backdrop {
+  overflow: hidden;
+  overscroll-behavior: contain;
+  background: rgba(10, 15, 25, 0.58);
+  backdrop-filter: blur(2px);
+}
+
+dialog.room-dialog {
+  width: min(100% - 1.5rem, 620px);
+  max-height: min(86dvh, 720px);
+  margin: auto;
+  padding: 0;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+  color: var(--text);
+  box-shadow: var(--shadow);
+  overflow: hidden;
+}
+
+dialog.room-dialog[open] {
+  display: flex;
+  flex-direction: column;
+}
+
+.room-dialog-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.1rem 1.25rem 0.9rem;
+  border-block-end: 1px solid var(--border);
+  flex-shrink: 0;
+}
+
+.room-dialog-title {
+  margin: 0;
+  font-size: 1.2rem;
+  line-height: 1.25;
+}
+
+.room-close-btn {
+  min-block-size: 38px;
+  padding: 0.35rem 0.85rem;
+  font-size: 0.86rem;
+  flex-shrink: 0;
+}
+
+.room-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  padding: 0.75rem 1.25rem;
+  border-block-end: 1px solid var(--border);
+  background: var(--surface-muted);
+  flex-shrink: 0;
+}
+
+.room-tabs:empty {
+  display: none;
+}
+
+.room-tab {
+  min-block-size: 36px;
+  padding: 0.35rem 0.85rem;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+  font-size: 0.84rem;
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.room-tab[aria-selected="true"] {
+  background: var(--brand);
+  color: var(--brand-text);
+  border-color: var(--brand);
+}
+
+.room-filter-bar {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  padding: 0.75rem 1.25rem;
+  border-block-end: 1px solid var(--border);
+  flex-shrink: 0;
+}
+
+.room-filter-bar input[type="search"] {
+  flex: 1;
+  min-block-size: 42px;
+  padding: 0.5rem 0.8rem;
+  font: inherit;
+  font-size: max(1rem, 0.95rem);
+  color: var(--text);
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+}
+
+.room-count {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+
+.room-dialog-status {
+  padding: 0.5rem 1.25rem 0;
+  font-size: 0.88rem;
+  color: var(--text-muted);
+  flex-shrink: 0;
+}
+
+.room-dialog-status:empty {
+  display: none;
+}
+
+.room-list-scroll {
+  overflow-y: auto;
+  flex: 1 1 auto;
+  min-height: 0;
+  padding: 0.75rem 1.25rem 1.15rem;
+}
+
+.room-student-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.room-student-item {
+  display: grid;
+  grid-template-columns: 2.3rem minmax(0, 1fr);
+  align-items: center;
+  gap: 0.7rem;
+  padding: 0.6rem 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--bg);
+}
+
+.room-student-item.is-me {
+  background: var(--accent-soft);
+  border-color: var(--brand);
+}
+
+.room-seat {
+  display: grid;
+  place-items: center;
+  min-inline-size: 2.2rem;
+  min-block-size: 2.2rem;
+  border-radius: var(--radius-sm);
+  background: var(--surface-muted);
+  font-size: 0.88rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.room-student-item.is-me .room-seat {
+  background: var(--brand);
+  color: var(--brand-text);
+}
+
+.room-student-info {
+  min-width: 0;
+}
+
+.room-student-name {
+  margin: 0;
+  font-weight: 700;
+  font-size: 0.96rem;
+  line-height: 1.35;
+  text-align: start;
+}
+
+.room-student-sub {
+  margin: 0.15rem 0 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.you-pill {
+  padding: 0.08rem 0.45rem;
+  border-radius: 999px;
+  background: var(--brand);
+  color: var(--brand-text);
+  font-size: 0.72rem;
+  font-weight: 700;
+}
+
+.room-empty {
+  text-align: center;
+  padding: 1.5rem 0.5rem;
+  color: var(--text-muted);
+  font-size: 0.92rem;
+}
+
+@media (max-width: 540px) {
+  dialog.room-dialog {
+    width: calc(100% - 1rem);
+    max-height: 88dvh;
+  }
+
+  .room-dialog-header,
+  .room-filter-bar,
+  .room-list-scroll {
+    padding-inline: 0.9rem;
+  }
+
+  .room-tabs {
+    padding-inline: 0.9rem;
+  }
 }
 
 .student-actions {

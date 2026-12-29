@@ -6,7 +6,7 @@
   <meta name="color-scheme" content="light dark">
   <title>FCIS Fall 2026 Exam Schedule Lookup</title>
   <meta name="description" content="Search your Fall 2026 final exam schedule, times, rooms, and seat numbers by student ID.">
-  <link rel="stylesheet" href="styles.css?v=2">
+  <link rel="stylesheet" href="styles.css?v=4">
 </head>
 <body>
   <a href="#main-content" class="skip-link visually-hidden">Skip to main content</a>
@@ -142,6 +142,40 @@
     </div>
   </footer>
 
-  <script src="app.js" defer></script>
+  <dialog id="room-dialog" class="room-dialog" closedby="any" aria-labelledby="room-dialog-title">
+    <div class="room-dialog-header">
+      <div>
+        <p class="eyebrow" id="room-dialog-meta"></p>
+        <h1 id="room-dialog-title" class="room-dialog-title"></h1>
+      </div>
+      <form method="dialog">
+        <button type="submit" class="btn btn-secondary room-close-btn" aria-label="Close room roster">Close</button>
+      </form>
+    </div>
+
+    <div id="room-tabs" class="room-tabs" role="tablist" aria-label="Rooms for this exam"></div>
+
+    <div class="room-filter-bar">
+      <label for="room-filter-input" class="visually-hidden">Filter students by name or ID</label>
+      <input
+        id="room-filter-input"
+        type="search"
+        placeholder="Find a friend by name or ID..."
+        autocomplete="off"
+        autocorrect="off"
+        autocapitalize="none"
+        spellcheck="false"
+      >
+      <span id="room-count" class="room-count" aria-live="polite"></span>
+    </div>
+
+    <div id="room-dialog-status" class="room-dialog-status" role="status" aria-live="polite"></div>
+
+    <div id="room-list-scroll" class="room-list-scroll">
+      <ul id="room-student-list" class="room-student-list"></ul>
+    </div>
+  </dialog>
+
+  <script src="app.js?v=3" defer></script>
 </body>
 </html>

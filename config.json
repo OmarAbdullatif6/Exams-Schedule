@@ -6,6 +6,7 @@
   "exam_title": "Final Exams",
   "author": "Omar Ahmed",
   "data_file": "./students_schedule.json",
+  "all_exams_file": "./all_exams.json",
   "exam_places_dir": "Exam-Places",
   "exam_times_dir": "Exam-Times"
 }

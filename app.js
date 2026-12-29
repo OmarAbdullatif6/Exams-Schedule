@@ -1,6 +1,7 @@
 (() => {
   let baseTitle = "FCIS Fall 2026 Exam Schedule Lookup";
   let dataFile = "./students_schedule.json";
+  let allExamsFile = "./all_exams.json";
 
   const brandMark = document.getElementById("brand-mark");
   const brandOrg = document.getElementById("brand-org");
@@ -30,6 +31,15 @@
   const clearBtn = document.getElementById("clear-btn");
   const retryBtn = document.getElementById("retry-btn");
 
+  const roomDialog = document.getElementById("room-dialog");
+  const roomDialogMeta = document.getElementById("room-dialog-meta");
+  const roomDialogTitle = document.getElementById("room-dialog-title");
+  const roomTabs = document.getElementById("room-tabs");
+  const roomFilterInput = document.getElementById("room-filter-input");
+  const roomCount = document.getElementById("room-count");
+  const roomDialogStatus = document.getElementById("room-dialog-status");
+  const roomStudentList = document.getElementById("room-student-list");
+
   const dateFmt = new Intl.DateTimeFormat("en-GB", {
     day: "numeric",
     month: "short",
@@ -41,6 +51,11 @@
 
   let schedulePromise = null;
   let studentsData = null;
+  let allExamsPromise = null;
+  let allExamsData = null;
+  let currentStudentId = null;
+  let activeExam = null;
+  let activePlaceIndex = 0;
 
   function setStatus(text, kind = "") {
     statusEl.textContent = text;
@@ -90,6 +105,7 @@
 
     baseTitle = `${shortName} ${term} Exam Schedule Lookup`;
     if (cfg.data_file) dataFile = cfg.data_file;
+    if (cfg.all_exams_file) allExamsFile = cfg.all_exams_file;
 
     if (brandMark) brandMark.textContent = shortName;
     if (brandOrg) brandOrg.textContent = university;
@@ -159,7 +175,189 @@
     window.history.replaceState(null, "", url.toString());
   }
 
+  async function loadAllExams() {
+    if (allExamsData) return allExamsData;
+    if (!allExamsPromise) {
+      allExamsPromise = fetch(allExamsFile, { cache: "no-store" })
+        .then((res) => {
+          if (!res.ok) throw new Error(`HTTP ${res.status}`);
+          return res.json();
+        })
+        .then((json) => {
+          allExamsData = json;
+          return json;
+        })
+        .catch((err) => {
+          allExamsPromise = null;
+          throw err;
+        });
+    }
+    return allExamsPromise;
+  }
+
+  function renderRoomStudents() {
+    if (!activeExam) return;
+    const place = activeExam.places[activePlaceIndex];
+    if (!place) return;
+
+    const query = normalizeId(roomFilterInput.value).toLowerCase();
+    const rawQuery = roomFilterInput.value.trim().toLowerCase();
+    const filtered = place.students.filter((s) => {
+      if (!rawQuery) return true;
+      return (
+        (s.name && s.name.toLowerCase().includes(rawQuery)) ||
+        (s.id && s.id.toLowerCase().includes(query))
+      );
+    });
+
+    roomCount.textContent =
+      rawQuery
+        ? `${filtered.length} / ${place.students.length}`
+        : `${place.students.length} student${place.students.length === 1 ? "" : "s"}`;
+
+    if (filtered.length === 0) {
+      const li = document.createElement("li");
+      li.className = "room-empty";
+      li.textContent = `No students match "${roomFilterInput.value.trim()}".`;
+      roomStudentList.replaceChildren(li);
+      return;
+    }
+
+    const frag = document.createDocumentFragment();
+    let myRowEl = null;
+
+    for (const s of filtered) {
+      const isMe = s.id === currentStudentId;
+      const li = document.createElement("li");
+      li.className = "room-student-item" + (isMe ? " is-me" : "");
+
+      const seat = document.createElement("div");
+      seat.className = "room-seat";
+      seat.textContent = s.serial != null ? String(s.serial) : "—";
+      li.appendChild(seat);
+
+      const info = document.createElement("div");
+      info.className = "room-student-info";
+
+      const nameEl = document.createElement("p");
+      nameEl.className = "room-student-name";
+      nameEl.setAttribute("lang", "ar");
+      nameEl.setAttribute("dir", "rtl");
+      nameEl.textContent = s.name || "Student";
+      info.appendChild(nameEl);
+
+      const sub = document.createElement("p");
+      sub.className = "room-student-sub";
+      sub.textContent = `${s.id} · ${s.program || ""} · ${formatLevel(s.level)}`;
+      if (isMe) {
+        const you = document.createElement("span");
+        you.className = "you-pill";
+        you.textContent = "You";
+        sub.appendChild(you);
+        myRowEl = li;
+      }
+      info.appendChild(sub);
+
+      li.appendChild(info);
+      frag.appendChild(li);
+    }
+
+    roomStudentList.replaceChildren(frag);
+    if (myRowEl && !rawQuery) {
+      myRowEl.scrollIntoView({ block: "center", behavior: "auto" });
+    }
+  }
+
+  function renderRoomTabs() {
+    if (!activeExam || activeExam.places.length <= 1) {
+      roomTabs.replaceChildren();
+      return;
+    }
+
+    const frag = document.createDocumentFragment();
+    activeExam.places.forEach((p, idx) => {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.role = "tab";
+      btn.className = "room-tab";
+      btn.setAttribute("aria-selected", String(idx === activePlaceIndex));
+      btn.textContent = `${p.exam_place} (${p.student_count})`;
+      btn.addEventListener("click", () => {
+        activePlaceIndex = idx;
+        renderRoomTabs();
+        renderRoomStudents();
+      });
+      frag.appendChild(btn);
+    });
+    roomTabs.replaceChildren(frag);
+  }
+
+  async function openRoomDialog(exam) {
+    const { title } = parseCourseHeader(exam);
+    const { main, weekday } = formatDateParts(exam.date);
+    roomDialogTitle.textContent = title;
+    roomDialogMeta.textContent = `${weekday ? `${weekday}, ` : ""}${main} · ${exam.exam_time || ""}`;
+    roomFilterInput.value = "";
+    roomTabs.replaceChildren();
+    roomStudentList.replaceChildren();
+    roomCount.textContent = "";
+    roomDialogStatus.textContent = "Loading room roster…";
+
+    if (!roomDialog.open) {
+      roomDialog.showModal();
+    }
+
+    try {
+      const allExams = await loadAllExams();
+      const found = allExams.find(
+        (e) =>
+          e.date === exam.date &&
+          e.exam_time === exam.exam_time &&
+          e.program === exam.program &&
+          e.course_name === exam.course_name
+      );
+
+      if (!found) {
+        roomDialogStatus.textContent = "Could not find the room roster for this exam.";
+        return;
+      }
+
+      activeExam = found;
+      const idx = found.places.findIndex(
+        (p) => p.exam_place === exam.exam_place && p.committee_number === exam.committee_number
+      );
+      activePlaceIndex = idx >= 0 ? idx : 0;
+      roomDialogStatus.textContent = "";
+      renderRoomTabs();
+      renderRoomStudents();
+      roomFilterInput.focus({ preventScroll: true });
+    } catch (err) {
+      roomDialogStatus.textContent = "Could not load room rosters (all_exams.json).";
+      console.error("Failed to load all_exams.json:", err);
+    }
+  }
+
+  roomFilterInput.addEventListener("input", () => {
+    renderRoomStudents();
+  });
+
+  // Fallback light-dismiss for browsers without <dialog closedby="any"> (e.g. Safari)
+  if (!("closedBy" in HTMLDialogElement.prototype)) {
+    const outside = (e, dialog) => {
+      const r = dialog.getBoundingClientRect();
+      return e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom;
+    };
+    let pressedOutside = false;
+    roomDialog.addEventListener("pointerdown", (e) => {
+      pressedOutside = outside(e, roomDialog);
+    });
+    roomDialog.addEventListener("pointerup", (e) => {
+      if (pressedOutside && outside(e, roomDialog)) roomDialog.close();
+    });
+  }
+
   function renderStudent(student) {
+    currentStudentId = student.id;
     emptyEl.hidden = true;
     resultsEl.hidden = false;
 
@@ -218,12 +416,18 @@
       tdCourse.appendChild(courseWrap);
       tr.appendChild(tdCourse);
 
-      // Place
+      // Place (clickable to see who is in the same room)
       const tdPlace = document.createElement("td");
-      const placeBadge = document.createElement("span");
-      placeBadge.className = "place-badge";
-      placeBadge.textContent = exam.exam_place || "—";
-      tdPlace.appendChild(placeBadge);
+      const placeBtn = document.createElement("button");
+      placeBtn.type = "button";
+      placeBtn.className = "place-badge";
+      placeBtn.textContent = exam.exam_place || "—";
+      placeBtn.setAttribute(
+        "aria-label",
+        `View students in ${exam.exam_place || "this room"} for ${title}`
+      );
+      placeBtn.addEventListener("click", () => openRoomDialog(exam));
+      tdPlace.appendChild(placeBtn);
       tr.appendChild(tdPlace);
 
       // Seat #
